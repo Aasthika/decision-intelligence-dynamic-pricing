@@ -14,7 +14,6 @@ def preprocess_data():
     df['sales_lag_1'] = df['sales'].shift(1)
     df['sales_lag_7'] = df['sales'].shift(7)
     df['rolling_7_sales'] = df['sales'].rolling(7).mean()
-
     df['day_of_week'] = df['Date'].dt.dayofweek
 
     df.dropna(inplace=True)
